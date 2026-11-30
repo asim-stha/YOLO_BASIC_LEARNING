@@ -1,0 +1,5 @@
+yolo-env/
+datasets/
+*.zip
+__pycache__/
+/yolo*.pt
